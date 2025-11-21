@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Favorite Marvel Superheroes</title>
+     <style>
+        .image {
+            height: 300px;         
+            object-fit: cover;   
+            width: 100%;
+        }
+
+        .card-hover:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Marvel Heroes</a>
+    </div>
+</nav>
+
+<!-- TITLE SECTION -->
+<section class="py-5 text-white" style="background:#e74c3c;">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">My Favorite Marvel Superheroes</h1>
+        <p class="lead mt-3">A tribute to the most iconic heroes of the Marvel Universe</p>
+    </div>
+</section>
+
+<!-- IMAGE SECTION-->
+<section class="py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold">Top Marvel Heroes</h2>
+        <p class="text-muted mb-5">Here are some of my all-time favorites.</p>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card card-hover">
+                    <img src="https://i.pinimg.com/736x/75/49/2b/75492b2612952350542b0c0d8c258e01.jpg" class="card-img-top image" alt="Iron Man">
+                    <div class="card-body text-start">
+                        <h5 class="card-title">Iron Man</h5>
+                        <p class="card-text">
+                            Genius billionaire Tony Stark, who built a high-tech suit of armor and became Iron Man to protect the world.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-hover">
+                    <img src="https://preview.redd.it/bekphnqftcb41.jpg?width=1080&crop=smart&auto=webp&s=8f9410508e9179cbca41927644de18fa9e4c294c" class="card-img-top image" alt="Spider-Man">
+                    <div class="card-body text-start">
+                        <h5 class="card-title">Spider-Man</h5>
+                        <p class="card-text">
+                            Peter Parker, bitten by a radioactive spider, uses his powers to fight crime while juggling life as a student.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-hover">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIX3hat8AeTMVaJCdlQSVpBgkdTSxlLEu_lw&s" class="card-img-top image" alt="Captain America">
+                    <div class="card-body text-start">
+                        <h5 class="card-title">Captain America</h5>
+                        <p class="card-text">
+                            Steve Rogers, enhanced to the peak of human perfection, fights for freedom as Captain America.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h3 class="fw-bold mb-3">About This Page</h3>
+        <p class="text-muted">
+            This website is a fan-made tribute to the Marvel superheroes who have inspired millions.
+            No JavaScript, just pure HTML and Bootstrap styling!
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-3 bg-dark text-white">
+    <small>© 2025 My Marvel Favorites | Designed with ❤️ using Bootstrap</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
